@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gitee 上传步骤</title>
+<style>
+:root { color-scheme: light; }
+body {
+  margin: 0;
+  background: #f6f8fb;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei",
+    "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.75;
+}
+main {
+  max-width: 900px;
+  margin: 32px auto 80px;
+  padding: 42px 52px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+h1 { font-size: 2rem; margin: 0 0 1.2rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin-top: 2rem; padding-bottom: 0.3rem; border-bottom: 1px solid #e5e7eb; }
+h3 { font-size: 1.08rem; margin-top: 1.5rem; }
+p, li { font-size: 0.98rem; }
+blockquote {
+  margin: 1rem 0;
+  padding: 0.7rem 1rem;
+  border-left: 4px solid #2563eb;
+  background: #eff6ff;
+  color: #1e3a8a;
+  border-radius: 0 8px 8px 0;
+}
+code {
+  background: #f1f5f9;
+  padding: 0.12rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 16px 18px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+pre code { background: transparent; color: inherit; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.92rem; }
+th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f8fafc; }
+a { color: #2563eb; }
+hr { border: none; border-top: 1px solid #e5e7eb; margin: 2rem 0; }
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body { background: #ffffff; }
+  main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  h1 { font-size: 1.55rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.2rem; }
+  h3 { font-size: 1rem; }
+  p, li { font-size: 0.9rem; }
+  table { font-size: 0.82rem; }
+  pre { font-size: 0.78rem; }
+  a { color: #000000; text-decoration: none; }
+  h2, h3 { page-break-after: avoid; }
+  table, pre, blockquote { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1 id="gitee">Gitee（码云）上传步骤</h1>
+<blockquote>
+<p>目标：把本地项目变成一个可以发给面试官的链接，例如：
+<code>https://gitee.com/你的用户名/voc-gap-radar</code></p>
+</blockquote>
+<hr />
+<h2 id="_1">先准备</h2>
+<ol>
+<li>确认代码压缩包在桌面：</li>
+</ol>
+<pre><code class="language-text">C:\Users\ffs\Desktop\VOC-Gap-Radar-项目代码.zip
+</code></pre>
+<ol start="2">
+<li>解压到桌面，得到文件夹：</li>
+</ol>
+<pre><code class="language-text">C:\Users\ffs\Desktop\voc-gap-radar
+</code></pre>
+<ol start="3">
+<li>确认文件夹里有：</li>
+</ol>
+<pre><code class="language-text">app.py
+core.py
+pipeline.py
+README.md
+data\
+docs\
+scripts\
+</code></pre>
+<blockquote>
+<p>不要把 <code>.env</code> 上传。里面有你的 API Key。<br />
+<code>.venv</code> 也不用上传，太大。</p>
+</blockquote>
+<hr />
+<h1 id="_2">方法一：网页上传（不装软件）</h1>
+<h2 id="1">1. 注册 / 登录</h2>
+<p>打开：</p>
+<pre><code class="language-text">https://gitee.com
+</code></pre>
+<p>用手机号或邮箱注册，然后登录。</p>
+<h2 id="2">2. 新建仓库</h2>
+<p>右上角 <code>+</code> → <strong>新建仓库</strong>。</p>
+<p>填写：</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>填什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仓库名称</td>
+<td><code>voc-gap-radar</code></td>
+</tr>
+<tr>
+<td>仓库路径</td>
+<td><code>voc-gap-radar</code></td>
+</tr>
+<tr>
+<td>仓库介绍</td>
+<td>从竞品评论到产品机会的 LLM Agent 原型</td>
+</tr>
+<tr>
+<td>是否开源</td>
+<td><strong>公开</strong></td>
+</tr>
+<tr>
+<td>初始化仓库</td>
+<td><strong>不要勾选</strong> README / .gitignore / 许可证</td>
+</tr>
+</tbody>
+</table>
+<p>点 <strong>创建</strong>。</p>
+<blockquote>
+<p>选择“公开”面试官才能直接打开。<br />
+如果选“私有”，需要把面试官加成员，比较麻烦。</p>
+</blockquote>
+<h2 id="3">3. 上传文件</h2>
+<p>进入新仓库页面，找到 <strong>上传文件</strong> 或 <strong>上传代码</strong>。</p>
+<ol>
+<li>解压 <code>VOC-Gap-Radar-项目代码.zip</code></li>
+<li>打开 <code>voc-gap-radar</code> 文件夹</li>
+<li>把里面的内容拖进上传区域</li>
+</ol>
+<p>如果 Gitee 支持拖文件夹，会一次性上传所有文件。</p>
+<p>如果只支持上传文件：</p>
+<ol>
+<li>先上传根目录文件：<code>app.py</code>、<code>core.py</code>、<code>pipeline.py</code>、<code>README.md</code> 等</li>
+<li>点 <strong>新建文件夹</strong>，创建 <code>data</code>、<code>docs</code>、<code>scripts</code></li>
+<li>进入每个文件夹，再点 <strong>上传文件</strong>，上传里面的文件</li>
+<li><code>.streamlit</code> 和 <code>.env.example</code> 是隐藏文件，找不到可以跳过；不影响运行</li>
+</ol>
+<h2 id="4">4. 提交</h2>
+<p>填写提交信息：</p>
+<pre><code class="language-text">Initial commit
+</code></pre>
+<p>点 <strong>提交</strong>。</p>
+<h2 id="5">5. 复制链接</h2>
+<p>浏览器地址栏就是项目地址：</p>
+<pre><code class="language-text">https://gitee.com/你的用户名/voc-gap-radar
+</code></pre>
+<p>把它发给面试官。</p>
+<hr />
+<h1 id="git">方法二：Git 命令行（更可靠）</h1>
+<p>适合愿意装一个 Git 的情况。文件夹多的时候比网页上传快。</p>
+<h2 id="1-git">1. 安装 Git</h2>
+<p>下载：</p>
+<pre><code class="language-text">https://git-scm.com/download/win
+</code></pre>
+<p>双击安装，全部默认选项即可。</p>
+<h2 id="2-gitee">2. 在 Gitee 新建仓库</h2>
+<p>和方法一一样，创建 <code>voc-gap-radar</code>，选择公开，不要初始化 README。</p>
+<p>创建后复制仓库的 HTTPS 地址：</p>
+<pre><code class="language-text">https://gitee.com/你的用户名/voc-gap-radar.git
+</code></pre>
+<h2 id="3-git-bash">3. 打开 Git Bash</h2>
+<p>进入项目文件夹：</p>
+<pre><code class="language-text">C:\Users\ffs\Desktop\voc-gap-radar
+</code></pre>
+<p>在文件夹空白处右键 → <strong>Open Git Bash here</strong>。</p>
+<p>或者打开 Git Bash，运行：</p>
+<pre><code class="language-bash">cd /c/Users/ffs/Desktop/voc-gap-radar
+</code></pre>
+<h2 id="4_1">4. 配置用户名和邮箱</h2>
+<pre><code class="language-bash">git config --global user.name &quot;高鹏&quot;
+git config --global user.email &quot;你的邮箱&quot;
+</code></pre>
+<h2 id="5_1">5. 初始化并提交</h2>
+<pre><code class="language-bash">git init
+git add .
+git commit -m &quot;Initial commit&quot;
+</code></pre>
+<blockquote>
+<p><code>.gitignore</code> 会自动排除 <code>.env</code>、<code>.venv</code>、<code>__pycache__</code>。</p>
+</blockquote>
+<h2 id="6-gitee">6. 关联 Gitee 仓库</h2>
+<p>把下面的地址换成你的仓库地址：</p>
+<pre><code class="language-bash">git remote add origin https://gitee.com/你的用户名/voc-gap-radar.git
+git branch -M master
+git push -u origin master
+</code></pre>
+<h2 id="7">7. 输入账号密码</h2>
+<ul>
+<li>用户名：你的 Gitee 用户名</li>
+<li>密码：你的 Gitee 密码</li>
+</ul>
+<p>如果密码不对，用<strong>私人令牌</strong>：</p>
+<ol>
+<li>Gitee → 设置 → 安全设置 → 私人令牌</li>
+<li>生成新令牌，勾选 <code>projects</code></li>
+<li>复制令牌</li>
+<li>在 Git 密码提示处粘贴令牌</li>
+</ol>
+<h2 id="8-rejected">8. 如果提示 rejected</h2>
+<p>如果新建仓库时勾选了 README，先合并：</p>
+<pre><code class="language-bash">git pull origin master --allow-unrelated-histories
+git push -u origin master
+</code></pre>
+<h2 id="9">9. 检查</h2>
+<p>打开：</p>
+<pre><code class="language-text">https://gitee.com/你的用户名/voc-gap-radar
+</code></pre>
+<p>确认能看到 <code>app.py</code>、<code>README.md</code>、<code>data</code>、<code>docs</code>。</p>
+<hr />
+<h1 id="_3">安全提醒</h1>
+<ul>
+<li>不要上传 <code>.env</code></li>
+<li>如果发现 <code>.env</code> 已经上传，立刻删除并更换 API Key：</li>
+</ul>
+<pre><code class="language-bash">git rm --cached .env
+git commit -m &quot;Remove .env&quot;
+git push
+</code></pre>
+<ul>
+<li>评论数据只用于个人研究/面试演示，不要公开传播</li>
+<li>仓库公开前，确认没有公司敏感数据</li>
+</ul>
+<hr />
+<h1 id="_4">发给面试官</h1>
+<pre><code class="language-text">项目代码（不含 API Key）：
+https://gitee.com/你的用户名/voc-gap-radar
+
+1 页项目说明：
+[PDF]
+
+2 分钟 demo：
+[视频链接]
+</code></pre>
+</main>
+</body>
+</html>

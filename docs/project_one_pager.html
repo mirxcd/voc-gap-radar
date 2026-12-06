@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>项目一页说明</title>
+<style>
+:root { color-scheme: light; }
+body {
+  margin: 0;
+  background: #f6f8fb;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei",
+    "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.75;
+}
+main {
+  max-width: 900px;
+  margin: 32px auto 80px;
+  padding: 42px 52px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+h1 { font-size: 2rem; margin: 0 0 1.2rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin-top: 2rem; padding-bottom: 0.3rem; border-bottom: 1px solid #e5e7eb; }
+h3 { font-size: 1.08rem; margin-top: 1.5rem; }
+p, li { font-size: 0.98rem; }
+blockquote {
+  margin: 1rem 0;
+  padding: 0.7rem 1rem;
+  border-left: 4px solid #2563eb;
+  background: #eff6ff;
+  color: #1e3a8a;
+  border-radius: 0 8px 8px 0;
+}
+code {
+  background: #f1f5f9;
+  padding: 0.12rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 16px 18px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+pre code { background: transparent; color: inherit; padding: 0; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.92rem; }
+th, td { border: 1px solid #e5e7eb; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f8fafc; }
+a { color: #2563eb; }
+hr { border: none; border-top: 1px solid #e5e7eb; margin: 2rem 0; }
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body { background: #ffffff; }
+  main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  h1 { font-size: 1.55rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.2rem; }
+  h3 { font-size: 1rem; }
+  p, li { font-size: 0.9rem; }
+  table { font-size: 0.82rem; }
+  pre { font-size: 0.78rem; }
+  a { color: #000000; text-decoration: none; }
+  h2, h3 { page-break-after: avoid; }
+  table, pre, blockquote { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1 id="voc-gap-radar">VOC Gap Radar</h1>
+<h3 id="_1">从竞品评论到产品机会的证据链</h3>
+<p>[你的名字] · 产品实习生（AI x Data） · 2026-12</p>
+<hr />
+<h2 id="_2">问题</h2>
+<p>卖家不缺评论，也不缺评论摘要。真正难回答的是：</p>
+<blockquote>
+<p><strong>竞品被夸的哪些点，是我们没满足的？我们该改什么？</strong></p>
+</blockquote>
+<hr />
+<h2 id="_3">方案</h2>
+<pre><code class="language-text">评论 CSV
+  → LLM 结构化提取（场景 / 痛点 / 满意点 + 原文引用）
+  → 主题聚合
+  → 跨产品差距计算
+  → 机会假设生成
+  → Critic 证据审查
+  → Markdown 报告
+</code></pre>
+<p>不是“让 AI 总结评论”，而是“让 AI 给出可验证的产品假设”。</p>
+<hr />
+<h2 id="_4">我现在有什么</h2>
+<ul>
+<li>3 个便携榨汁机产品 × 每个 5 条 = <strong>15 条真实评论 pilot</strong></li>
+<li><strong>3 个机会假设</strong>：搅拌性能、易清洗、耐用性</li>
+<li><strong>9/9 条引用可回溯</strong>，Critic 主动标记样本局限</li>
+<li>一个可运行的 Streamlit Web demo，支持 CSV 上传、实时分析、报告导出</li>
+</ul>
+<hr />
+<h2 id="_5">三个初步发现</h2>
+<table>
+<thead>
+<tr>
+<th>发现</th>
+<th>数据</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>搅拌性能</strong></td>
+<td>我们痛点率 20%，竞品最佳好评率 100%</td>
+<td>追赶机会</td>
+</tr>
+<tr>
+<td><strong>易清洗</strong></td>
+<td>我们好评率 80%，竞品最高痛点率 20%</td>
+<td>差异化优势</td>
+</tr>
+<tr>
+<td><strong>耐用性</strong></td>
+<td>我们痛点率 40%，竞品最高痛点率 20%</td>
+<td>追赶 + 行业问题</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>样本只有 15 条，1 条评论就会让比例变化 20 个百分点，所以这些是<strong>假设</strong>，不是结论。</p>
+</blockquote>
+<hr />
+<h2 id="_6">怎么验证</h2>
+<ol>
+<li>从 Walmart / Best Buy / Ninja 官网补到每个产品 20-30 条评论</li>
+<li>对 Top 3 机会做 5 个目标用户访谈</li>
+<li>做一版详情页 A/B 测试，看加购率和退货率</li>
+</ol>
+<hr />
+<h2 id="_7">局限</h2>
+<ul>
+<li>样本小：3 个产品 × 5 条</li>
+<li>浏览器翻译偏差：正文为中文译文</li>
+<li>缺少 2-3★ 中评、ASIN、购买验证等元数据</li>
+<li>单时间点，无法看趋势</li>
+</ul>
+<hr />
+<h2 id="_8">我的角色</h2>
+<p>研究问题、数据设计、流程设计、提示词、评估指标、产品判断。</p>
+<p>代码使用 AI 编程工具辅助实现，我能解释每一层为什么这样设计，也能指出它哪里会错。</p>
+<hr />
+<h2 id="_9">链接</h2>
+<ul>
+<li>Demo：<code>[现场演示 / 2 分钟录屏链接]</code></li>
+<li>报告：<code>[Markdown / PDF 链接]</code></li>
+<li>代码：<code>[GitHub / 网盘链接]</code></li>
+</ul>
+</main>
+</body>
+</html>

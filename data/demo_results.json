@@ -1,0 +1,1379 @@
+{
+  "meta": {
+    "mode": "demo",
+    "data_source": "120 条合成评论（模拟 Amazon 评论结构，仅用于演示）",
+    "our_product": "FreshGo 便携榨汁机",
+    "generated_at": "2026-12-06"
+  },
+  "overview": {
+    "total_reviews": 120,
+    "products": [
+      {
+        "product_id": "A",
+        "product_name": "FreshGo 便携榨汁机",
+        "asin": "B0FRESHGO1",
+        "review_count": 40,
+        "avg_rating": 2.67,
+        "rating_dist": {
+          "1": 5,
+          "2": 15,
+          "3": 10,
+          "4": 8,
+          "5": 2
+        }
+      },
+      {
+        "product_id": "B",
+        "product_name": "BlendGo 2 便携榨汁机",
+        "asin": "B0BLENDGO2",
+        "review_count": 40,
+        "avg_rating": 3.5,
+        "rating_dist": {
+          "1": 1,
+          "2": 9,
+          "3": 10,
+          "4": 9,
+          "5": 11
+        }
+      },
+      {
+        "product_id": "C",
+        "product_name": "JuiceMate Mini 便携榨汁机",
+        "asin": "B0JUICEMATE3",
+        "review_count": 40,
+        "avg_rating": 2.7,
+        "rating_dist": {
+          "1": 8,
+          "2": 14,
+          "3": 6,
+          "4": 6,
+          "5": 6
+        }
+      }
+    ],
+    "avg_rating": 2.96,
+    "low_rating_share": 0.433,
+    "high_rating_share": 0.35,
+    "date_range": "2026-08-01 ~ 2026-11-29"
+  },
+  "theme_stats": [
+    {
+      "theme": "battery_life",
+      "label": "续航/电池",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 7,
+      "delight_count": 0,
+      "mentions": 7,
+      "avg_severity": 4.14,
+      "pain_rate": 0.175,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-001",
+          "quote": "Got this as a gift and finally tried it. After a week, the battery holds less and less. I can't rely on it.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. After a week, the battery holds less and less. I can't rely on it."
+        },
+        {
+          "review_id": "A-015",
+          "quote": "After reading the reviews, I expected more. A full charge barely lasts four blends. It died halfway through my a protein shake.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. A full charge barely lasts four blends. It died halfway through my a protein shake."
+        },
+        {
+          "review_id": "A-003",
+          "quote": "Got this as a gift and finally tried it. After a month, the battery holds less and less. I can't rely on it.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. After a month, the battery holds less and less. I can't rely on it."
+        }
+      ]
+    },
+    {
+      "theme": "battery_life",
+      "label": "续航/电池",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 7,
+      "mentions": 7,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.175,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-019",
+          "quote": "Honest review after two weeks of use. One charge got me through a whole trip. Very convenient. No regrets.",
+          "kind": "delight",
+          "detail": "Honest review after two weeks of use. One charge got me through a whole trip. Very convenient. No regrets."
+        },
+        {
+          "review_id": "B-005",
+          "quote": "I use it mainly for the gym. The battery lasts longer than I expected. I only charge it once a week.",
+          "kind": "delight",
+          "detail": "I use it mainly for the gym. The battery lasts longer than I expected. I only charge it once a week."
+        },
+        {
+          "review_id": "B-034",
+          "quote": "I've been using this for a week and I'm impressed. One charge got me through a whole trip. Very convenient. No regrets.",
+          "kind": "delight",
+          "detail": "I've been using this for a week and I'm impressed. One charge got me through a whole trip. Very convenient. No regrets."
+        }
+      ]
+    },
+    {
+      "theme": "blending_power",
+      "label": "搅拌/碎冰能力",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 9,
+      "mentions": 9,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.225,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-017",
+          "quote": "Bought this for the gym. Handles frozen fruit and ice easily. Better than I expected.",
+          "kind": "delight",
+          "detail": "Bought this for the gym. Handles frozen fruit and ice easily. Better than I expected."
+        },
+        {
+          "review_id": "B-015",
+          "quote": "Bought this for travel. Crushed a protein shake without any problem. Surprisingly powerful for its size. No regrets.",
+          "kind": "delight",
+          "detail": "Bought this for travel. Crushed a protein shake without any problem. Surprisingly powerful for its size. No regrets."
+        },
+        {
+          "review_id": "B-023",
+          "quote": "Honest review after three months of use. Crushed baby food without any problem. Surprisingly powerful for its size. No regrets.",
+          "kind": "delight",
+          "detail": "Honest review after three months of use. Crushed baby food without any problem. Surprisingly powerful for its size. No regrets."
+        }
+      ]
+    },
+    {
+      "theme": "blending_power",
+      "label": "搅拌/碎冰能力",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 7,
+      "delight_count": 0,
+      "mentions": 7,
+      "avg_severity": 3.71,
+      "pain_rate": 0.175,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-034",
+          "quote": "Honest review after a month of use. It says it can crush ice, but baby food came out mostly whole. Very disappointing.",
+          "kind": "pain",
+          "detail": "Honest review after a month of use. It says it can crush ice, but baby food came out mostly whole. Very disappointing."
+        },
+        {
+          "review_id": "A-009",
+          "quote": "Bought this for my protein shakes, but I'm disappointed. I wanted a quick smoothie with frozen berries, but it couldn't handle it. My old blender did fine.",
+          "kind": "pain",
+          "detail": "Bought this for my protein shakes, but I'm disappointed. I wanted a quick smoothie with frozen berries, but it couldn't handle it. My old blender did fine."
+        },
+        {
+          "review_id": "A-030",
+          "quote": "Wanted a portable blender for making baby food, but this isn't it. Tried to blend coffee and it left big chunks. The blades just spin and nothing happens.",
+          "kind": "pain",
+          "detail": "Wanted a portable blender for making baby food, but this isn't it. Tried to blend coffee and it left big chunks. The blades just spin and nothing happens."
+        }
+      ]
+    },
+    {
+      "theme": "blending_power",
+      "label": "搅拌/碎冰能力",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 7,
+      "mentions": 7,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.175,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-006",
+          "quote": "Honest review after a month of use. The blades are stronger than they look. frozen mango was no challenge.",
+          "kind": "delight",
+          "detail": "Honest review after a month of use. The blades are stronger than they look. frozen mango was no challenge."
+        },
+        {
+          "review_id": "C-016",
+          "quote": "Honest review after a month of use. The blades are stronger than they look. baby food was no challenge. No regrets.",
+          "kind": "delight",
+          "detail": "Honest review after a month of use. The blades are stronger than they look. baby food was no challenge. No regrets."
+        },
+        {
+          "review_id": "C-026",
+          "quote": "Got this as a gift and finally tried it. The blades are stronger than they look. baby food was no challenge. Does exactly what I needed.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. The blades are stronger than they look. baby food was no challenge. Does exactly what I needed."
+        }
+      ]
+    },
+    {
+      "theme": "capacity",
+      "label": "容量",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 3,
+      "delight_count": 0,
+      "mentions": 3,
+      "avg_severity": 4.0,
+      "pain_rate": 0.075,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-037",
+          "quote": "Wanted a portable blender for making baby food, but this isn't it. The capacity is too small for my protein shake. I need a bigger cup. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "Wanted a portable blender for making baby food, but this isn't it. The capacity is too small for my protein shake. I need a bigger cup. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "A-036",
+          "quote": "Honest review after three months of use. The cup is smaller than expected. I have to make two batches for one smoothie. Would not buy again.",
+          "kind": "pain",
+          "detail": "Honest review after three months of use. The cup is smaller than expected. I have to make two batches for one smoothie. Would not buy again."
+        },
+        {
+          "review_id": "A-026",
+          "quote": "After reading the reviews, I expected more. It only holds enough for a small snack, not a meal replacement.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. It only holds enough for a small snack, not a meal replacement."
+        }
+      ]
+    },
+    {
+      "theme": "capacity",
+      "label": "容量",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 3,
+      "mentions": 3,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.075,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-014",
+          "quote": "Wanted a portable blender for the gym and this fits the bill. The capacity is just right for one smoothie.",
+          "kind": "delight",
+          "detail": "Wanted a portable blender for the gym and this fits the bill. The capacity is just right for one smoothie."
+        },
+        {
+          "review_id": "C-027",
+          "quote": "I use it mainly for my protein shakes. I like that it's small. It doesn't take up counter space. Happy with the purchase.",
+          "kind": "delight",
+          "detail": "I use it mainly for my protein shakes. I like that it's small. It doesn't take up counter space. Happy with the purchase."
+        },
+        {
+          "review_id": "C-018",
+          "quote": "I use it mainly for travel. Good size for a snack or a light breakfast.",
+          "kind": "delight",
+          "detail": "I use it mainly for travel. Good size for a snack or a light breakfast."
+        }
+      ]
+    },
+    {
+      "theme": "capacity",
+      "label": "容量",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 2,
+      "delight_count": 0,
+      "mentions": 2,
+      "avg_severity": 3.0,
+      "pain_rate": 0.05,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-037",
+          "quote": "Bought this for travel, but I'm disappointed. The capacity is too small for my protein shake. I need a bigger cup. Save your money.",
+          "kind": "pain",
+          "detail": "Bought this for travel, but I'm disappointed. The capacity is too small for my protein shake. I need a bigger cup. Save your money."
+        },
+        {
+          "review_id": "B-016",
+          "quote": "Bought this for the gym, but I'm disappointed. It only holds enough for a small snack, not a meal replacement.",
+          "kind": "pain",
+          "detail": "Bought this for the gym, but I'm disappointed. It only holds enough for a small snack, not a meal replacement."
+        }
+      ]
+    },
+    {
+      "theme": "charging",
+      "label": "充电体验",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 4,
+      "delight_count": 0,
+      "mentions": 4,
+      "avg_severity": 3.75,
+      "pain_rate": 0.1,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-005",
+          "quote": "Honest review after a week of use. The charging cable is short and proprietary. Annoying to travel with. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "Honest review after a week of use. The charging cable is short and proprietary. Annoying to travel with. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "C-040",
+          "quote": "Bought this for my protein shakes, but I'm disappointed. The charging cable is short and proprietary. Annoying to travel with.",
+          "kind": "pain",
+          "detail": "Bought this for my protein shakes, but I'm disappointed. The charging cable is short and proprietary. Annoying to travel with."
+        },
+        {
+          "review_id": "C-039",
+          "quote": "I've been using this for two weeks and it's not holding up. The charging port is awkward and the cable falls out. USB-C would be better. Would not buy again.",
+          "kind": "pain",
+          "detail": "I've been using this for two weeks and it's not holding up. The charging port is awkward and the cable falls out. USB-C would be better. Would not buy again."
+        }
+      ]
+    },
+    {
+      "theme": "charging",
+      "label": "充电体验",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 1,
+      "mentions": 1,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.025,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-027",
+          "quote": "Wanted a portable blender for travel and this fits the bill. Charging is simple and fast. No complaints. Happy with the purchase.",
+          "kind": "delight",
+          "detail": "Wanted a portable blender for travel and this fits the bill. Charging is simple and fast. No complaints. Happy with the purchase."
+        }
+      ]
+    },
+    {
+      "theme": "cleaning",
+      "label": "清洗难度",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 6,
+      "delight_count": 0,
+      "mentions": 6,
+      "avg_severity": 4.5,
+      "pain_rate": 0.15,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-007",
+          "quote": "Bought this for making baby food, but I'm disappointed. You need a bottle brush to clean it properly. Not convenient at the office. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "Bought this for making baby food, but I'm disappointed. You need a bottle brush to clean it properly. Not convenient at the office. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "C-028",
+          "quote": "Got this as a gift and finally tried it. You need a bottle brush to clean it properly. Not convenient at the office. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. You need a bottle brush to clean it properly. Not convenient at the office. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "C-031",
+          "quote": "I've been using this for three months and it's not holding up. Cleaning takes longer than making the smoothie. berry seeds hides in the corners.",
+          "kind": "pain",
+          "detail": "I've been using this for three months and it's not holding up. Cleaning takes longer than making the smoothie. berry seeds hides in the corners."
+        }
+      ]
+    },
+    {
+      "theme": "cleaning",
+      "label": "清洗难度",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 4,
+      "mentions": 4,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.1,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-012",
+          "quote": "Got this as a gift and finally tried it. I clean it at the office sink in under a minute. Does exactly what I needed.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. I clean it at the office sink in under a minute. Does exactly what I needed."
+        },
+        {
+          "review_id": "A-032",
+          "quote": "I've been using this for a week and I'm impressed. Rinses clean in seconds. Much easier than my old bullet blender.",
+          "kind": "delight",
+          "detail": "I've been using this for a week and I'm impressed. Rinses clean in seconds. Much easier than my old bullet blender."
+        },
+        {
+          "review_id": "A-018",
+          "quote": "Bought this for travel. Rinses clean in seconds. Much easier than my old bullet blender.",
+          "kind": "delight",
+          "detail": "Bought this for travel. Rinses clean in seconds. Much easier than my old bullet blender."
+        }
+      ]
+    },
+    {
+      "theme": "cleaning",
+      "label": "清洗难度",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 2,
+      "mentions": 2,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.05,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-002",
+          "quote": "I use it mainly for travel. I clean it at the office sink in under a minute. Would recommend for light use.",
+          "kind": "delight",
+          "detail": "I use it mainly for travel. I clean it at the office sink in under a minute. Would recommend for light use."
+        },
+        {
+          "review_id": "B-006",
+          "quote": "Got this as a gift and finally tried it. Add water and a drop of soap, blend, and it's clean. No scrubbing.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. Add water and a drop of soap, blend, and it's clean. No scrubbing."
+        }
+      ]
+    },
+    {
+      "theme": "customer_service",
+      "label": "客服/售后",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 3,
+      "delight_count": 0,
+      "mentions": 3,
+      "avg_severity": 4.0,
+      "pain_rate": 0.075,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-007",
+          "quote": "Bought this for travel, but I'm disappointed. No response after three emails. I gave up.",
+          "kind": "pain",
+          "detail": "Bought this for travel, but I'm disappointed. No response after three emails. I gave up."
+        },
+        {
+          "review_id": "B-033",
+          "quote": "I've been using this for two weeks and it's not holding up. Support never answered my email. The return process is a nightmare. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "I've been using this for two weeks and it's not holding up. Support never answered my email. The return process is a nightmare. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "B-009",
+          "quote": "Bought this for making baby food, but I'm disappointed. No response after three emails. I gave up. Save your money.",
+          "kind": "pain",
+          "detail": "Bought this for making baby food, but I'm disappointed. No response after three emails. I gave up. Save your money."
+        }
+      ]
+    },
+    {
+      "theme": "customer_service",
+      "label": "客服/售后",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 1,
+      "delight_count": 0,
+      "mentions": 1,
+      "avg_severity": 4.0,
+      "pain_rate": 0.025,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-005",
+          "quote": "After reading the reviews, I expected more. I tried to get a replacement and got ignored for two weeks.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. I tried to get a replacement and got ignored for two weeks."
+        }
+      ]
+    },
+    {
+      "theme": "design",
+      "label": "外观/颜值",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 2,
+      "mentions": 2,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.05,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-031",
+          "quote": "Bought this for travel. I get compliments on it. The design is clean and modern.",
+          "kind": "delight",
+          "detail": "Bought this for travel. I get compliments on it. The design is clean and modern."
+        },
+        {
+          "review_id": "B-013",
+          "quote": "Got this as a gift and finally tried it. Small, cute, and easy to store. I like the look.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. Small, cute, and easy to store. I like the look."
+        }
+      ]
+    },
+    {
+      "theme": "design",
+      "label": "外观/颜值",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 1,
+      "mentions": 1,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.025,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-031",
+          "quote": "Honest review after a week of use. The design is simple and doesn't look out of place in the office. Happy with the purchase.",
+          "kind": "delight",
+          "detail": "Honest review after a week of use. The design is simple and doesn't look out of place in the office. Happy with the purchase."
+        }
+      ]
+    },
+    {
+      "theme": "design",
+      "label": "外观/颜值",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 1,
+      "mentions": 1,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.025,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-008",
+          "quote": "I use it mainly for making baby food. The design is simple and doesn't look out of place in the office. Would recommend for light use.",
+          "kind": "delight",
+          "detail": "I use it mainly for making baby food. The design is simple and doesn't look out of place in the office. Would recommend for light use."
+        }
+      ]
+    },
+    {
+      "theme": "durability",
+      "label": "耐用性/质量",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 4,
+      "delight_count": 0,
+      "mentions": 4,
+      "avg_severity": 4.5,
+      "pain_rate": 0.1,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-013",
+          "quote": "Got this as a gift and finally tried it. The plastic cracked after a month. I expected better quality.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. The plastic cracked after a month. I expected better quality."
+        },
+        {
+          "review_id": "C-002",
+          "quote": "Bought this for travel, but I'm disappointed. Stopped working after three months. Support said it was normal wear. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "Bought this for travel, but I'm disappointed. Stopped working after three months. Support said it was normal wear. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "C-035",
+          "quote": "Got this as a gift and finally tried it. The motor started smelling burnt after two weeks. Not built to last.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. The motor started smelling burnt after two weeks. Not built to last."
+        }
+      ]
+    },
+    {
+      "theme": "durability",
+      "label": "耐用性/质量",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 3,
+      "delight_count": 0,
+      "mentions": 3,
+      "avg_severity": 3.67,
+      "pain_rate": 0.075,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-038",
+          "quote": "Wanted a portable blender for the gym, but this isn't it. The plastic cracked after a month. I expected better quality. Two stars because the concept is good.",
+          "kind": "pain",
+          "detail": "Wanted a portable blender for the gym, but this isn't it. The plastic cracked after a month. I expected better quality. Two stars because the concept is good."
+        },
+        {
+          "review_id": "A-014",
+          "quote": "Wanted a portable blender for the gym, but this isn't it. Stopped working after a month. Support said it was normal wear. Two stars because the concept is good.",
+          "kind": "pain",
+          "detail": "Wanted a portable blender for the gym, but this isn't it. Stopped working after a month. Support said it was normal wear. Two stars because the concept is good."
+        },
+        {
+          "review_id": "A-025",
+          "quote": "I've been using this for a week and it's not holding up. The motor started smelling burnt after two weeks. Not built to last.",
+          "kind": "pain",
+          "detail": "I've been using this for a week and it's not holding up. The motor started smelling burnt after two weeks. Not built to last."
+        }
+      ]
+    },
+    {
+      "theme": "durability",
+      "label": "耐用性/质量",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 2,
+      "delight_count": 0,
+      "mentions": 2,
+      "avg_severity": 3.5,
+      "pain_rate": 0.05,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-039",
+          "quote": "Bought this for travel, but I'm disappointed. The plastic cracked after a month. I expected better quality.",
+          "kind": "pain",
+          "detail": "Bought this for travel, but I'm disappointed. The plastic cracked after a month. I expected better quality."
+        },
+        {
+          "review_id": "B-020",
+          "quote": "Honest review after a week of use. It feels cheap and the blade wobbles. I don't trust it.",
+          "kind": "pain",
+          "detail": "Honest review after a week of use. It feels cheap and the blade wobbles. I don't trust it."
+        }
+      ]
+    },
+    {
+      "theme": "leakage",
+      "label": "漏水/密封",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 8,
+      "delight_count": 0,
+      "mentions": 8,
+      "avg_severity": 3.88,
+      "pain_rate": 0.2,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-001",
+          "quote": "Honest review after two weeks of use. The lid doesn't seal properly. I found coffee in my bag. Two stars because the concept is good.",
+          "kind": "pain",
+          "detail": "Honest review after two weeks of use. The lid doesn't seal properly. I found coffee in my bag. Two stars because the concept is good."
+        },
+        {
+          "review_id": "C-020",
+          "quote": "Wanted a portable blender for my protein shakes, but this isn't it. Leaked in my backpack even when I tightened the lid. Not safe to carry. Would not buy again.",
+          "kind": "pain",
+          "detail": "Wanted a portable blender for my protein shakes, but this isn't it. Leaked in my backpack even when I tightened the lid. Not safe to carry. Would not buy again."
+        },
+        {
+          "review_id": "C-022",
+          "quote": "After reading the reviews, I expected more. The lid doesn't seal properly. I found leafy greens in my bag.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. The lid doesn't seal properly. I found leafy greens in my bag."
+        }
+      ]
+    },
+    {
+      "theme": "leakage",
+      "label": "漏水/密封",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 5,
+      "mentions": 5,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.125,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-022",
+          "quote": "Honest review after a month of use. Finally a portable blender that doesn't leak in my lunch bag.",
+          "kind": "delight",
+          "detail": "Honest review after a month of use. Finally a portable blender that doesn't leak in my lunch bag."
+        },
+        {
+          "review_id": "A-016",
+          "quote": "Bought this for the office. Never leaked once, even with frozen berries inside. Does exactly what I needed.",
+          "kind": "delight",
+          "detail": "Bought this for the office. Never leaked once, even with frozen berries inside. Does exactly what I needed."
+        },
+        {
+          "review_id": "A-028",
+          "quote": "I use it mainly for making baby food. Never leaked once, even with a protein shake inside.",
+          "kind": "delight",
+          "detail": "I use it mainly for making baby food. Never leaked once, even with a protein shake inside."
+        }
+      ]
+    },
+    {
+      "theme": "noise",
+      "label": "噪音",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 6,
+      "delight_count": 0,
+      "mentions": 6,
+      "avg_severity": 4.0,
+      "pain_rate": 0.15,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-004",
+          "quote": "Wanted a portable blender for travel, but this isn't it. For a small blender it is surprisingly loud. I avoid using it early in the morning.",
+          "kind": "pain",
+          "detail": "Wanted a portable blender for travel, but this isn't it. For a small blender it is surprisingly loud. I avoid using it early in the morning."
+        },
+        {
+          "review_id": "B-001",
+          "quote": "After reading the reviews, I expected more. Sounds like a lawn mower. I can't use it in the office. Save your money.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. Sounds like a lawn mower. I can't use it in the office. Save your money."
+        },
+        {
+          "review_id": "B-025",
+          "quote": "Bought this for the office, but I'm disappointed. It works, but it's loud enough that my wife asked what was happening. Would not buy again.",
+          "kind": "pain",
+          "detail": "Bought this for the office, but I'm disappointed. It works, but it's loud enough that my wife asked what was happening. Would not buy again."
+        }
+      ]
+    },
+    {
+      "theme": "noise",
+      "label": "噪音",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 4,
+      "delight_count": 0,
+      "mentions": 4,
+      "avg_severity": 4.5,
+      "pain_rate": 0.1,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-013",
+          "quote": "After reading the reviews, I expected more. Sounds like a lawn mower. I can't use it in the office.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. Sounds like a lawn mower. I can't use it in the office."
+        },
+        {
+          "review_id": "A-021",
+          "quote": "After reading the reviews, I expected more. The noise is worse than the blending. My roommate can hear it in the next room. Hope they fix this in the next version.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. The noise is worse than the blending. My roommate can hear it in the next room. Hope they fix this in the next version."
+        },
+        {
+          "review_id": "A-011",
+          "quote": "Got this as a gift and finally tried it. For a small blender it is surprisingly loud. I avoid using it early in the morning.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. For a small blender it is surprisingly loud. I avoid using it early in the morning."
+        }
+      ]
+    },
+    {
+      "theme": "noise",
+      "label": "噪音",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 4,
+      "delight_count": 0,
+      "mentions": 4,
+      "avg_severity": 4.25,
+      "pain_rate": 0.1,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-009",
+          "quote": "I've been using this for a month and it's not holding up. Sounds like a lawn mower. I can't use it in the office.",
+          "kind": "pain",
+          "detail": "I've been using this for a month and it's not holding up. Sounds like a lawn mower. I can't use it in the office."
+        },
+        {
+          "review_id": "C-019",
+          "quote": "Got this as a gift and finally tried it. For a small blender it is surprisingly loud. I avoid using it early in the morning.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. For a small blender it is surprisingly loud. I avoid using it early in the morning."
+        },
+        {
+          "review_id": "C-015",
+          "quote": "I've been using this for a month and it's not holding up. Sounds like a lawn mower. I can't use it in the office.",
+          "kind": "pain",
+          "detail": "I've been using this for a month and it's not holding up. Sounds like a lawn mower. I can't use it in the office."
+        }
+      ]
+    },
+    {
+      "theme": "portability",
+      "label": "便携性",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 4,
+      "mentions": 4,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.1,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-011",
+          "quote": "Wanted a portable blender for travel and this fits the bill. Fits in my desk and doesn't take up much space. No regrets.",
+          "kind": "delight",
+          "detail": "Wanted a portable blender for travel and this fits the bill. Fits in my desk and doesn't take up much space. No regrets."
+        },
+        {
+          "review_id": "B-026",
+          "quote": "Wanted a portable blender for the office and this fits the bill. Light enough to carry all day. The size is perfect.",
+          "kind": "delight",
+          "detail": "Wanted a portable blender for the office and this fits the bill. Light enough to carry all day. The size is perfect."
+        },
+        {
+          "review_id": "B-040",
+          "quote": "Got this as a gift and finally tried it. I take it to the gym, office, and on trips. Very portable. No regrets.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. I take it to the gym, office, and on trips. Very portable. No regrets."
+        }
+      ]
+    },
+    {
+      "theme": "portability",
+      "label": "便携性",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 3,
+      "mentions": 3,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.075,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-004",
+          "quote": "I use it mainly for making baby food. It fits in my cup holder and my gym bag. Exactly what I wanted.",
+          "kind": "delight",
+          "detail": "I use it mainly for making baby food. It fits in my cup holder and my gym bag. Exactly what I wanted."
+        },
+        {
+          "review_id": "A-017",
+          "quote": "Bought this for travel. It fits in my cup holder and my backpack. Exactly what I wanted. Does exactly what I needed.",
+          "kind": "delight",
+          "detail": "Bought this for travel. It fits in my cup holder and my backpack. Exactly what I wanted. Does exactly what I needed."
+        },
+        {
+          "review_id": "A-023",
+          "quote": "Got this as a gift and finally tried it. Light enough to carry all day. The size is perfect. Does exactly what I needed.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. Light enough to carry all day. The size is perfect. Does exactly what I needed."
+        }
+      ]
+    },
+    {
+      "theme": "price_value",
+      "label": "性价比",
+      "product_id": "B",
+      "product_name": "BlendGo 2 便携榨汁机",
+      "pain_count": 3,
+      "delight_count": 0,
+      "mentions": 3,
+      "avg_severity": 3.33,
+      "pain_rate": 0.075,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "B-012",
+          "quote": "Got this as a gift and finally tried it. Too expensive for a product that leaks.",
+          "kind": "pain",
+          "detail": "Got this as a gift and finally tried it. Too expensive for a product that leaks."
+        },
+        {
+          "review_id": "B-022",
+          "quote": "After reading the reviews, I expected more. I regret paying this much. A basic blender would do more. Save your money.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. I regret paying this much. A basic blender would do more. Save your money."
+        },
+        {
+          "review_id": "B-010",
+          "quote": "After reading the reviews, I expected more. I regret paying this much. A basic blender would do more.",
+          "kind": "pain",
+          "detail": "After reading the reviews, I expected more. I regret paying this much. A basic blender would do more."
+        }
+      ]
+    },
+    {
+      "theme": "price_value",
+      "label": "性价比",
+      "product_id": "C",
+      "product_name": "JuiceMate Mini 便携榨汁机",
+      "pain_count": 0,
+      "delight_count": 3,
+      "mentions": 3,
+      "avg_severity": null,
+      "pain_rate": 0.0,
+      "delight_rate": 0.075,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "C-033",
+          "quote": "Got this as a gift and finally tried it. Good price for the quality. I would buy it again. Does exactly what I needed.",
+          "kind": "delight",
+          "detail": "Got this as a gift and finally tried it. Good price for the quality. I would buy it again. Does exactly what I needed."
+        },
+        {
+          "review_id": "C-023",
+          "quote": "I use it mainly for making baby food. Good price for the quality. I would buy it again. No regrets.",
+          "kind": "delight",
+          "detail": "I use it mainly for making baby food. Good price for the quality. I would buy it again. No regrets."
+        },
+        {
+          "review_id": "C-032",
+          "quote": "Honest review after a week of use. Good price for the quality. I would buy it again.",
+          "kind": "delight",
+          "detail": "Honest review after a week of use. Good price for the quality. I would buy it again."
+        }
+      ]
+    },
+    {
+      "theme": "price_value",
+      "label": "性价比",
+      "product_id": "A",
+      "product_name": "FreshGo 便携榨汁机",
+      "pain_count": 1,
+      "delight_count": 0,
+      "mentions": 1,
+      "avg_severity": 3.0,
+      "pain_rate": 0.025,
+      "delight_rate": 0.0,
+      "review_count": 40,
+      "quotes": [
+        {
+          "review_id": "A-006",
+          "quote": "Honest review after two weeks of use. Not worth the money. The motor is weak and the cup is small. Two stars because the concept is good.",
+          "kind": "pain",
+          "detail": "Honest review after two weeks of use. Not worth the money. The motor is weak and the cup is small. Two stars because the concept is good."
+        }
+      ]
+    }
+  ],
+  "theme_summary": [
+    {
+      "theme": "blending_power",
+      "label": "搅拌/碎冰能力",
+      "pain_mentions": 7,
+      "delight_mentions": 16,
+      "total_mentions": 23,
+      "products": 3
+    },
+    {
+      "theme": "battery_life",
+      "label": "续航/电池",
+      "pain_mentions": 7,
+      "delight_mentions": 7,
+      "total_mentions": 14,
+      "products": 2
+    },
+    {
+      "theme": "noise",
+      "label": "噪音",
+      "pain_mentions": 14,
+      "delight_mentions": 0,
+      "total_mentions": 14,
+      "products": 3
+    },
+    {
+      "theme": "leakage",
+      "label": "漏水/密封",
+      "pain_mentions": 8,
+      "delight_mentions": 5,
+      "total_mentions": 13,
+      "products": 2
+    },
+    {
+      "theme": "cleaning",
+      "label": "清洗难度",
+      "pain_mentions": 6,
+      "delight_mentions": 6,
+      "total_mentions": 12,
+      "products": 3
+    },
+    {
+      "theme": "durability",
+      "label": "耐用性/质量",
+      "pain_mentions": 9,
+      "delight_mentions": 0,
+      "total_mentions": 9,
+      "products": 3
+    },
+    {
+      "theme": "capacity",
+      "label": "容量",
+      "pain_mentions": 5,
+      "delight_mentions": 3,
+      "total_mentions": 8,
+      "products": 3
+    },
+    {
+      "theme": "portability",
+      "label": "便携性",
+      "pain_mentions": 0,
+      "delight_mentions": 7,
+      "total_mentions": 7,
+      "products": 2
+    },
+    {
+      "theme": "price_value",
+      "label": "性价比",
+      "pain_mentions": 4,
+      "delight_mentions": 3,
+      "total_mentions": 7,
+      "products": 3
+    },
+    {
+      "theme": "charging",
+      "label": "充电体验",
+      "pain_mentions": 4,
+      "delight_mentions": 1,
+      "total_mentions": 5,
+      "products": 2
+    },
+    {
+      "theme": "customer_service",
+      "label": "客服/售后",
+      "pain_mentions": 4,
+      "delight_mentions": 0,
+      "total_mentions": 4,
+      "products": 2
+    },
+    {
+      "theme": "design",
+      "label": "外观/颜值",
+      "pain_mentions": 0,
+      "delight_mentions": 4,
+      "total_mentions": 4,
+      "products": 3
+    }
+  ],
+  "gaps": [
+    {
+      "theme": "blending_power",
+      "label": "搅拌/碎冰能力",
+      "type": "catch_up",
+      "score": 0.4,
+      "confidence": "high",
+      "total_mentions": 23,
+      "our_pain_rate": 0.175,
+      "our_delight_rate": 0.0,
+      "max_competitor_delight_rate": 0.225,
+      "max_competitor_pain_rate": 0.0,
+      "summary": "我们痛点率 18%，竞品最佳好评率 22%；竞品最高痛点率 0%，我们好评率 0%。"
+    },
+    {
+      "theme": "battery_life",
+      "label": "续航/电池",
+      "type": "catch_up",
+      "score": 0.35,
+      "confidence": "high",
+      "total_mentions": 14,
+      "our_pain_rate": 0.175,
+      "our_delight_rate": 0.0,
+      "max_competitor_delight_rate": 0.175,
+      "max_competitor_pain_rate": 0.0,
+      "summary": "我们痛点率 18%，竞品最佳好评率 18%；竞品最高痛点率 0%，我们好评率 0%。"
+    },
+    {
+      "theme": "leakage",
+      "label": "漏水/密封",
+      "type": "advantage",
+      "score": 0.325,
+      "confidence": "high",
+      "total_mentions": 13,
+      "our_pain_rate": 0.0,
+      "our_delight_rate": 0.125,
+      "max_competitor_delight_rate": 0.0,
+      "max_competitor_pain_rate": 0.2,
+      "summary": "我们痛点率 0%，竞品最佳好评率 0%；竞品最高痛点率 20%，我们好评率 12%。"
+    },
+    {
+      "theme": "cleaning",
+      "label": "清洗难度",
+      "type": "advantage",
+      "score": 0.15,
+      "confidence": "high",
+      "total_mentions": 12,
+      "our_pain_rate": 0.0,
+      "our_delight_rate": 0.1,
+      "max_competitor_delight_rate": 0.05,
+      "max_competitor_pain_rate": 0.15,
+      "summary": "我们痛点率 0%，竞品最佳好评率 5%；竞品最高痛点率 15%，我们好评率 10%。"
+    },
+    {
+      "theme": "capacity",
+      "label": "容量",
+      "type": "watch",
+      "score": 0.125,
+      "confidence": "high",
+      "total_mentions": 8,
+      "our_pain_rate": 0.075,
+      "our_delight_rate": 0.0,
+      "max_competitor_delight_rate": 0.075,
+      "max_competitor_pain_rate": 0.05,
+      "summary": "我们痛点率 8%，竞品最佳好评率 8%；竞品最高痛点率 5%，我们好评率 0%。"
+    },
+    {
+      "theme": "charging",
+      "label": "充电体验",
+      "type": "watch",
+      "score": 0.125,
+      "confidence": "medium",
+      "total_mentions": 5,
+      "our_pain_rate": 0.0,
+      "our_delight_rate": 0.025,
+      "max_competitor_delight_rate": 0.0,
+      "max_competitor_pain_rate": 0.1,
+      "summary": "我们痛点率 0%，竞品最佳好评率 0%；竞品最高痛点率 10%，我们好评率 2%。"
+    },
+    {
+      "theme": "noise",
+      "label": "噪音",
+      "type": "industry_gap",
+      "score": 0.117,
+      "confidence": "high",
+      "total_mentions": 14,
+      "our_pain_rate": 0.1,
+      "our_delight_rate": 0.0,
+      "max_competitor_delight_rate": 0.0,
+      "max_competitor_pain_rate": 0.15,
+      "summary": "我们痛点率 10%，竞品最佳好评率 0%；竞品最高痛点率 15%，我们好评率 0%。"
+    },
+    {
+      "theme": "durability",
+      "label": "耐用性/质量",
+      "type": "watch",
+      "score": 0.075,
+      "confidence": "high",
+      "total_mentions": 9,
+      "our_pain_rate": 0.075,
+      "our_delight_rate": 0.0,
+      "max_competitor_delight_rate": 0.0,
+      "max_competitor_pain_rate": 0.1,
+      "summary": "我们痛点率 8%，竞品最佳好评率 0%；竞品最高痛点率 10%，我们好评率 0%。"
+    }
+  ],
+  "opportunities": [
+    {
+      "title": "把“碎冰/冷冻水果”做成第一卖点",
+      "type": "catch_up",
+      "confidence": "high",
+      "target_user": "健身/办公室人群，习惯用冷冻水果或蛋白粉做代餐",
+      "insight": "竞品 BlendGo 2 在碎冰和冷冻水果上被高频表扬，而 FreshGo 的差评集中在“打不碎”。这不是价格问题，而是核心性能问题。",
+      "solution": "升级电机扭矩和刀头，增加“冷冻水果/碎冰”模式；详情页用对比视频证明，而不是只写参数。",
+      "evidence": [
+        {
+          "review_id": "A-034",
+          "quote": "Honest review after a month of use. It says it can crush ice, but baby food came out mostly whole. Very disappointing.",
+          "product": "FreshGo 便携榨汁机",
+          "why": "FreshGo 用户明确抱怨冷冻水果/冰块打不碎，属于核心性能问题。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "A-009",
+          "quote": "Bought this for my protein shakes, but I'm disappointed. I wanted a quick smoothie with frozen berries, but it couldn't handle it. My old blender did fine.",
+          "product": "FreshGo 便携榨汁机",
+          "why": "FreshGo 用户明确抱怨冷冻水果/冰块打不碎，属于核心性能问题。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "B-017",
+          "quote": "Bought this for the gym. Handles frozen fruit and ice easily. Better than I expected.",
+          "product": "BlendGo 2 便携榨汁机",
+          "why": "竞品 BlendGo 2 用户明确表扬碎冰和冷冻水果能力，证明这是可实现的卖点。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "B-015",
+          "quote": "Bought this for travel. Crushed a protein shake without any problem. Surprisingly powerful for its size. No regrets.",
+          "product": "BlendGo 2 便携榨汁机",
+          "why": "竞品 BlendGo 2 用户明确表扬碎冰和冷冻水果能力，证明这是可实现的卖点。",
+          "quote_valid": true
+        }
+      ],
+      "risks": [
+        "电机和刀头升级会带来成本上升。",
+        "更强动力可能让噪音变大，需要同步做减震。",
+        "需要验证用户是否愿意为碎冰能力支付溢价。"
+      ],
+      "validation_plan": "先做 5 个目标用户访谈，再做两版详情页 A/B 测试；指标为加购率、退货率和差评关键词变化。"
+    },
+    {
+      "title": "把“防漏 + 易清洗”做成差异化卖点",
+      "type": "advantage",
+      "confidence": "high",
+      "target_user": "通勤/办公室/健身房用户，需要把榨汁机放进背包或健身包",
+      "insight": "竞品 JuiceMate 的差评集中在漏水和清洗；FreshGo 在这两点被好评。这说明“随身携带不翻车”是一个可守住的差异化位置。",
+      "solution": "强化密封圈和杯盖结构，附赠清洁刷；详情页突出“放包里不漏、30 秒冲洗”，并用真实通勤场景演示。",
+      "evidence": [
+        {
+          "review_id": "A-022",
+          "quote": "Honest review after a month of use. Finally a portable blender that doesn't leak in my lunch bag.",
+          "product": "FreshGo 便携榨汁机",
+          "why": "FreshGo 用户把‘不漏’作为携带场景的关键满意点。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "A-016",
+          "quote": "Bought this for the office. Never leaked once, even with frozen berries inside. Does exactly what I needed.",
+          "product": "FreshGo 便携榨汁机",
+          "why": "FreshGo 用户把‘不漏’作为携带场景的关键满意点。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "A-012",
+          "quote": "Got this as a gift and finally tried it. I clean it at the office sink in under a minute. Does exactly what I needed.",
+          "product": "FreshGo 便携榨汁机",
+          "why": "易清洗是办公室/通勤场景的高频满意点。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "C-001",
+          "quote": "Honest review after two weeks of use. The lid doesn't seal properly. I found coffee in my bag. Two stars because the concept is good.",
+          "product": "JuiceMate Mini 便携榨汁机",
+          "why": "竞品 JuiceMate 用户集中抱怨漏水，说明这是未被满足的需求。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "C-020",
+          "quote": "Wanted a portable blender for my protein shakes, but this isn't it. Leaked in my backpack even when I tightened the lid. Not safe to carry. Would not buy again.",
+          "product": "JuiceMate Mini 便携榨汁机",
+          "why": "竞品 JuiceMate 用户集中抱怨漏水，说明这是未被满足的需求。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "C-007",
+          "quote": "Bought this for making baby food, but I'm disappointed. You need a bottle brush to clean it properly. Not convenient at the office. Hope they fix this in the next version.",
+          "product": "JuiceMate Mini 便携榨汁机",
+          "why": "竞品用户抱怨清洗麻烦，进一步支持‘易清洗’的差异化价值。",
+          "quote_valid": true
+        }
+      ],
+      "risks": [
+        "密封圈会老化，需要做长期寿命测试。",
+        "易清洗是低门槛卖点，竞品可能快速跟进。",
+        "需要确认“不漏”在不同杯型和使用角度下都成立。"
+      ],
+      "validation_plan": "招募 100 个用户做 2 周携带测试，记录漏水投诉和清洗耗时；对比退货原因中“漏水/难清洗”的占比。"
+    },
+    {
+      "title": "做一个“办公室静音”版本",
+      "type": "industry_gap",
+      "confidence": "medium",
+      "target_user": "办公室、共享空间和对噪音敏感的用户",
+      "insight": "三个产品都有噪音抱怨；用户愿意为静音多付 20%，这是一个高价值机会。",
+      "solution": "增加隔音罩/减震结构，提供“静音模式”；在详情页用分贝仪对比演示。",
+      "evidence": [
+        {
+          "review_id": "A-013",
+          "quote": "After reading the reviews, I expected more. Sounds like a lawn mower. I can't use it in the office.",
+          "product": "FreshGo 便携榨汁机",
+          "why": "三个产品都有噪音抱怨，说明这是品类级痛点。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "B-004",
+          "quote": "Wanted a portable blender for travel, but this isn't it. For a small blender it is surprisingly loud. I avoid using it early in the morning.",
+          "product": "BlendGo 2 便携榨汁机",
+          "why": "三个产品都有噪音抱怨，说明这是品类级痛点。",
+          "quote_valid": true
+        },
+        {
+          "review_id": "C-009",
+          "quote": "I've been using this for a month and it's not holding up. Sounds like a lawn mower. I can't use it in the office.",
+          "product": "JuiceMate Mini 便携榨汁机",
+          "why": "三个产品都有噪音抱怨，说明这是品类级痛点。",
+          "quote_valid": true
+        }
+      ],
+      "risks": [
+        "静音结构可能牺牲搅拌功率。",
+        "会增加体积和重量，影响便携性。",
+        "“愿意多付 20%”目前没有数据支持，不能直接写进结论。"
+      ],
+      "validation_plan": "先做价格敏感度测试（Van Westendorp）和 5 个办公室用户访谈；确认付费意愿后，再投入硬件开模。"
+    }
+  ],
+  "critic": [
+    {
+      "title": "把“碎冰/冷冻水果”做成第一卖点",
+      "status": "supported",
+      "issues": [],
+      "suggested_fix": ""
+    },
+    {
+      "title": "把“防漏 + 易清洗”做成差异化卖点",
+      "status": "supported",
+      "issues": [],
+      "suggested_fix": ""
+    },
+    {
+      "title": "做一个“办公室静音”版本",
+      "status": "weak",
+      "issues": [
+        "“用户愿意为静音多付 20%”没有数据支持。",
+        "噪音抱怨只有 14 条，不能代表整个品类。"
+      ],
+      "suggested_fix": "删除具体溢价结论，改为“需要验证付费意愿”；先做价格敏感度测试和更大样本的评论分析。"
+    }
+  ],
+  "evaluation": {
+    "evidence_quotes": 13,
+    "valid_quotes": 13,
+    "quote_validity": 1.0,
+    "flagged_claims": 1,
+    "theme_coverage": 12,
+    "review_coverage": 1.0,
+    "gold_recall": null,
+    "note": "演示模式使用合成评论和 oracle 主题标签；引用准确率由程序逐条校验。切换到实时模式并配置 API Key 后，可在 57 条 gold set 上计算主题召回率。"
+  },
+  "report_markdown": "# VOC Gap Radar 分析报告\n\n- 数据来源：120 条合成评论（模拟 Amazon 评论结构，仅用于演示）\n- 运行模式：demo\n- 我们的产品：FreshGo 便携榨汁机\n- 评论总数：120\n- 平均评分：2.96\n- 低分评论占比：43%\n\n## 一、数据概览\n\n| 产品 | 评论数 | 平均评分 | 低分占比 |\n| --- | ---: | ---: | ---: |\n| FreshGo 便携榨汁机 | 40 | 2.67 | 50% |\n| BlendGo 2 便携榨汁机 | 40 | 3.5 | 25% |\n| JuiceMate Mini 便携榨汁机 | 40 | 2.7 | 55% |\n\n## 二、高频主题\n\n| 主题 | 总提及 | 痛点提及 | 好评提及 | 涉及产品数 |\n| --- | ---: | ---: | ---: | ---: |\n| 搅拌/碎冰能力 | 23 | 7 | 16 | 3 |\n| 续航/电池 | 14 | 7 | 7 | 2 |\n| 噪音 | 14 | 14 | 0 | 3 |\n| 漏水/密封 | 13 | 8 | 5 | 2 |\n| 清洗难度 | 12 | 6 | 6 | 3 |\n| 耐用性/质量 | 9 | 9 | 0 | 3 |\n| 容量 | 8 | 5 | 3 | 3 |\n| 便携性 | 7 | 0 | 7 | 2 |\n| 性价比 | 7 | 4 | 3 | 3 |\n| 充电体验 | 5 | 4 | 1 | 2 |\n\n## 三、竞品差距\n\n| 主题 | 类型 | 分数 | 置信度 | 解释 |\n| --- | --- | ---: | --- | --- |\n| 搅拌/碎冰能力 | 追赶机会 | 0.4 | 高 | 我们痛点率 18%，竞品最佳好评率 22%；竞品最高痛点率 0%，我们好评率 0%。 |\n| 续航/电池 | 追赶机会 | 0.35 | 高 | 我们痛点率 18%，竞品最佳好评率 18%；竞品最高痛点率 0%，我们好评率 0%。 |\n| 漏水/密封 | 差异化优势 | 0.325 | 高 | 我们痛点率 0%，竞品最佳好评率 0%；竞品最高痛点率 20%，我们好评率 12%。 |\n| 清洗难度 | 差异化优势 | 0.15 | 高 | 我们痛点率 0%，竞品最佳好评率 5%；竞品最高痛点率 15%，我们好评率 10%。 |\n| 容量 | 观察 | 0.125 | 高 | 我们痛点率 8%，竞品最佳好评率 8%；竞品最高痛点率 5%，我们好评率 0%。 |\n| 充电体验 | 观察 | 0.125 | 中 | 我们痛点率 0%，竞品最佳好评率 0%；竞品最高痛点率 10%，我们好评率 2%。 |\n| 噪音 | 行业机会 | 0.117 | 高 | 我们痛点率 10%，竞品最佳好评率 0%；竞品最高痛点率 15%，我们好评率 0%。 |\n| 耐用性/质量 | 观察 | 0.075 | 高 | 我们痛点率 8%，竞品最佳好评率 0%；竞品最高痛点率 10%，我们好评率 0%。 |\n\n## 四、产品机会假设\n\n### 机会 1：把“碎冰/冷冻水果”做成第一卖点\n\n- 类型：追赶机会\n- 置信度：高\n- 目标用户：健身/办公室人群，习惯用冷冻水果或蛋白粉做代餐\n- 洞察：竞品 BlendGo 2 在碎冰和冷冻水果上被高频表扬，而 FreshGo 的差评集中在“打不碎”。这不是价格问题，而是核心性能问题。\n- 方案假设：升级电机扭矩和刀头，增加“冷冻水果/碎冰”模式；详情页用对比视频证明，而不是只写参数。\n\n**证据：**\n\n> “Honest review after a month of use. It says it can crush ice, but baby food came out mostly whole. Very disappointing.”  \n> — FreshGo 便携榨汁机 / A-034  \n> FreshGo 用户明确抱怨冷冻水果/冰块打不碎，属于核心性能问题。\n\n> “Bought this for my protein shakes, but I'm disappointed. I wanted a quick smoothie with frozen berries, but it couldn't handle it. My old blender did fine.”  \n> — FreshGo 便携榨汁机 / A-009  \n> FreshGo 用户明确抱怨冷冻水果/冰块打不碎，属于核心性能问题。\n\n> “Bought this for the gym. Handles frozen fruit and ice easily. Better than I expected.”  \n> — BlendGo 2 便携榨汁机 / B-017  \n> 竞品 BlendGo 2 用户明确表扬碎冰和冷冻水果能力，证明这是可实现的卖点。\n\n> “Bought this for travel. Crushed a protein shake without any problem. Surprisingly powerful for its size. No regrets.”  \n> — BlendGo 2 便携榨汁机 / B-015  \n> 竞品 BlendGo 2 用户明确表扬碎冰和冷冻水果能力，证明这是可实现的卖点。\n\n**风险：**\n- 电机和刀头升级会带来成本上升。\n- 更强动力可能让噪音变大，需要同步做减震。\n- 需要验证用户是否愿意为碎冰能力支付溢价。\n\n**验证计划：** 先做 5 个目标用户访谈，再做两版详情页 A/B 测试；指标为加购率、退货率和差评关键词变化。\n\n**证据审查：** supported \n\n### 机会 2：把“防漏 + 易清洗”做成差异化卖点\n\n- 类型：差异化优势\n- 置信度：高\n- 目标用户：通勤/办公室/健身房用户，需要把榨汁机放进背包或健身包\n- 洞察：竞品 JuiceMate 的差评集中在漏水和清洗；FreshGo 在这两点被好评。这说明“随身携带不翻车”是一个可守住的差异化位置。\n- 方案假设：强化密封圈和杯盖结构，附赠清洁刷；详情页突出“放包里不漏、30 秒冲洗”，并用真实通勤场景演示。\n\n**证据：**\n\n> “Honest review after a month of use. Finally a portable blender that doesn't leak in my lunch bag.”  \n> — FreshGo 便携榨汁机 / A-022  \n> FreshGo 用户把‘不漏’作为携带场景的关键满意点。\n\n> “Bought this for the office. Never leaked once, even with frozen berries inside. Does exactly what I needed.”  \n> — FreshGo 便携榨汁机 / A-016  \n> FreshGo 用户把‘不漏’作为携带场景的关键满意点。\n\n> “Got this as a gift and finally tried it. I clean it at the office sink in under a minute. Does exactly what I needed.”  \n> — FreshGo 便携榨汁机 / A-012  \n> 易清洗是办公室/通勤场景的高频满意点。\n\n> “Honest review after two weeks of use. The lid doesn't seal properly. I found coffee in my bag. Two stars because the concept is good.”  \n> — JuiceMate Mini 便携榨汁机 / C-001  \n> 竞品 JuiceMate 用户集中抱怨漏水，说明这是未被满足的需求。\n\n> “Wanted a portable blender for my protein shakes, but this isn't it. Leaked in my backpack even when I tightened the lid. Not safe to carry. Would not buy again.”  \n> — JuiceMate Mini 便携榨汁机 / C-020  \n> 竞品 JuiceMate 用户集中抱怨漏水，说明这是未被满足的需求。\n\n> “Bought this for making baby food, but I'm disappointed. You need a bottle brush to clean it properly. Not convenient at the office. Hope they fix this in the next version.”  \n> — JuiceMate Mini 便携榨汁机 / C-007  \n> 竞品用户抱怨清洗麻烦，进一步支持‘易清洗’的差异化价值。\n\n**风险：**\n- 密封圈会老化，需要做长期寿命测试。\n- 易清洗是低门槛卖点，竞品可能快速跟进。\n- 需要确认“不漏”在不同杯型和使用角度下都成立。\n\n**验证计划：** 招募 100 个用户做 2 周携带测试，记录漏水投诉和清洗耗时；对比退货原因中“漏水/难清洗”的占比。\n\n**证据审查：** supported \n\n### 机会 3：做一个“办公室静音”版本\n\n- 类型：行业机会\n- 置信度：中\n- 目标用户：办公室、共享空间和对噪音敏感的用户\n- 洞察：三个产品都有噪音抱怨；用户愿意为静音多付 20%，这是一个高价值机会。\n- 方案假设：增加隔音罩/减震结构，提供“静音模式”；在详情页用分贝仪对比演示。\n\n**证据：**\n\n> “After reading the reviews, I expected more. Sounds like a lawn mower. I can't use it in the office.”  \n> — FreshGo 便携榨汁机 / A-013  \n> 三个产品都有噪音抱怨，说明这是品类级痛点。\n\n> “Wanted a portable blender for travel, but this isn't it. For a small blender it is surprisingly loud. I avoid using it early in the morning.”  \n> — BlendGo 2 便携榨汁机 / B-004  \n> 三个产品都有噪音抱怨，说明这是品类级痛点。\n\n> “I've been using this for a month and it's not holding up. Sounds like a lawn mower. I can't use it in the office.”  \n> — JuiceMate Mini 便携榨汁机 / C-009  \n> 三个产品都有噪音抱怨，说明这是品类级痛点。\n\n**风险：**\n- 静音结构可能牺牲搅拌功率。\n- 会增加体积和重量，影响便携性。\n- “愿意多付 20%”目前没有数据支持，不能直接写进结论。\n\n**验证计划：** 先做价格敏感度测试（Van Westendorp）和 5 个办公室用户访谈；确认付费意愿后，再投入硬件开模。\n\n**证据审查：** weak “用户愿意为静音多付 20%”没有数据支持。；噪音抱怨只有 14 条，不能代表整个品类。\n**修正建议：** 删除具体溢价结论，改为“需要验证付费意愿”；先做价格敏感度测试和更大样本的评论分析。\n\n## 五、评估\n\n| 指标 | 值 |\n| --- | ---: |\n| 证据引用数 | 13 |\n| 有效引用数 | 13 |\n| 引用准确率 | 100% |\n| 被标记的结论数 | 1 |\n| 覆盖主题数 | 12 |\n| 评论覆盖率 | 100% |\n\n> 演示模式使用合成评论和 oracle 主题标签；引用准确率由程序逐条校验。切换到实时模式并配置 API Key 后，可在 57 条 gold set 上计算主题召回率。\n\n## 六、局限\n\n- 评论样本量有限，不能代表整个品类；结论应视为假设，而不是定论。\n- 评论存在自选择偏差：愿意写评论的用户不一定代表所有用户。\n- 主题分类是固定 taxonomy，可能遗漏新出现的需求；`other` 需要人工复盘。\n- LLM 可能把相关性当成因果；所有机会都需要用访谈、问卷或 A/B 测试验证。\n\n## 七、下一步\n\n1. 用真实评论数据替换演示数据，扩大到 500-1000 条。\n2. 对 Top 3 机会做 5 个用户访谈，验证痛点频率和付费意愿。\n3. 做一版落地页或详情页 A/B 测试，观察加购率和退货率。\n4. 把评论分析接入 ASIN 数据工具，形成持续的 VOC 监控。\n"
+}

@@ -1,0 +1,7 @@
+review_id,product_name,rating,title,body,asin,date,variant
+A-001,FreshGo 便携榨汁机,2,Couldn't handle frozen fruit,"Tried to blend frozen berries and it left big chunks. The blades just spin.",B0FRESHGO1,2026-10-01,White
+A-002,FreshGo 便携榨汁机,5,No leaks so far,"I toss it in my backpack with a laptop and don't worry.",B0FRESHGO1,2026-10-03,White
+B-001,BlendGo 2 便携榨汁机,5,Surprisingly powerful,"Crushed ice cubes without any problem. Better than I expected.",B0BLENDGO2,2026-10-02,Black
+B-002,BlendGo 2 便携榨汁机,2,Very loud,"It works, but it's loud enough that my coworker asked what was happening.",B0BLENDGO2,2026-10-05,Black
+C-001,JuiceMate Mini 便携榨汁机,1,Leaked in my bag,"It leaked all over my backpack. The seal came loose after a few uses.",B0JUICEMATE3,2026-10-04,Mint
+C-002,JuiceMate Mini 便携榨汁机,4,Good size,"Perfect single serving size. Fits in my bag.",B0JUICEMATE3,2026-10-06,Mint
