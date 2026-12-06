@@ -13,8 +13,7 @@
 - **特色**：每条机会都带原文引用；Critic 会主动标出过度推断和无证据结论
 - **技术**：Python + Streamlit + pandas + OpenAI-compatible LLM API
 
-> 第一次用？先看 `docs/3-day-plan.md`，按 3 天冲刺计划执行。
-
+快速开始：双击 run.bat，浏览器打开 http://localhost:8501；没有 API Key 也能用演示模式。
 ---
 
 ## 3 分钟跑起来
